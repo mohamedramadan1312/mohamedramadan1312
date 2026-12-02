@@ -1,45 +1,40 @@
-# Hi there! I'm Mohamed Ramadan Al-Bayoumi 👋
+# Mohamed Ramadan Al-Bayoumi
 
-### 🚀 Junior Java & Database Developer | Data Science Student at Helwan University
+Junior Java and Oracle Database Developer, Giza, Egypt.
+B.Sc. Data Science student at Helwan International Technological University (HITU), 2025-2029.
 
-I am an ambitious developer specializing in building Java desktop applications integrated with robust relational databases (Oracle DB & PL/SQL). I love design patterns, data modeling, and writing clean, efficient code. Currently, I am expanding my skills in **Oracle APEX** and pursuing my B.Sc. in **Data Science**.
+I build Java desktop applications that run on Oracle databases: normalized schemas, PL/SQL triggers and sequences, JDBC integration and Swing interfaces.
 
----
+## Projects
 
-### 🛠️ Tech Stack & Tools
+### Hotel Management System
+Java, Oracle 11g, PL/SQL, JDBC, Swing
+- 10+ table normalized schema with foreign key and CHECK constraints
+- Audit triggers logging every INSERT, UPDATE and DELETE to a user_action_log table
+- Backup tables for room, customer and hall recovery, sequences for IDs
+- Billing reports and an occupancy and revenue dashboard
+https://github.com/mohamedramadan1312/Hotel-Management-System
 
-- **Programming:** 
-  ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) 
-  ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-- **Database & Backend:** 
-  ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white) 
-  ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) 
-  ![SQL](https://img.shields.io/badge/SQL-00599C?style=flat) 
-  ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat)
-- **Frontend & Desktop:** 
-  ![Java Swing](https://img.shields.io/badge/Java%20Swing-orange?style=flat) 
-  ![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-F80000?style=flat) (Learning)
-- **Tools & Platforms:** 
-  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) 
-  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) 
-  ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+### Java Calculator
+Java, Swing
+- Four builds: console, OOP core, hand-coded Swing GUI and NetBeans GUI builder
+https://github.com/mohamedramadan1312/Java-Calculator
 
----
+### RAFIQ, Islamic knowledge assistant (in progress)
+Flask, Oracle 11g XE, Google OAuth
+- University project, team of 3, I lead
+- Conversations, bookmarks, answer ratings, per-account data isolation, Arabic support
+- Code and README to be published
 
-### 📈 GitHub Stats
+## Skills
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedramadan1312&show_icons=true&theme=radical" alt="Mohamed's GitHub Stats" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedramadan1312&layout=compact&theme=radical" alt="Top Languages" width="300"/>
-</p>
+Java (OOP, JDBC, Swing), SQL, PL/SQL, Oracle Database 11g, MySQL, Python, Git, Oracle APEX (learning)
 
----
+## Certifications
 
-### 🎯 Current Focus & Goals
-- 🎓 Studying **Data Science** at Helwan University (Class of 2029).
-- 💻 Building low-code web applications using **Oracle APEX**.
-- 🤖 Integrating AI models (Gemini API) into software solutions.
+Oracle Database Explorer and Oracle SQL Explorer, October 2024
 
-### 📬 Connect with Me:
-- **LinkedIn:** [linkedin.com/in/mohamed-ramadan-mral](https://linkedin.com/in/mohamed-ramadan-mral)
-- **Email:** mohamedsene097@gmail.com
+## Contact
+
+LinkedIn: https://linkedin.com/in/mohamed-ramadan-mral
+Email: mohamedsene097@gmail.com
